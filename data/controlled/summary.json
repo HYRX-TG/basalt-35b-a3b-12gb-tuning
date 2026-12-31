@@ -1,0 +1,122 @@
+{
+  "C0_old256k": {
+    "ssd_experts": 2276,
+    "ssd_gib": 3.8,
+    "loaded_gib": 15.9,
+    "conv": {
+      "tps": 111.0,
+      "accept": 59.3,
+      "draft_len": 2.97
+    },
+    "struct": {
+      "tps": 315.0,
+      "accept": 93.4,
+      "draft_len": 6.9
+    },
+    "prose": {
+      "tps": 105.0,
+      "accept": 47.2,
+      "draft_len": 1.96
+    },
+    "ready_s": 10.0,
+    "desc": "旧 256K 档 reserve700 / RAM预算7G / ram-reserve1024",
+    "rc": 0,
+    "sec": 63.9
+  },
+  "C1_new12gb": {
+    "ssd_experts": 825,
+    "ssd_gib": 1.4,
+    "loaded_gib": 18.3,
+    "conv": {
+      "tps": 70.0,
+      "accept": 56.4,
+      "draft_len": 2.93
+    },
+    "struct": {
+      "tps": 267.0,
+      "accept": 93.6,
+      "draft_len": 6.87
+    },
+    "prose": {
+      "tps": 57.0,
+      "accept": 51.6,
+      "draft_len": 2.04
+    },
+    "ready_s": 11.0,
+    "desc": "新 bat 推荐档 reserve300 / RAM预算9G / ram-reserve512",
+    "rc": 0,
+    "sec": 80.6
+  },
+  "C2_ram11": {
+    "ssd_experts": 327,
+    "ssd_gib": 0.5,
+    "loaded_gib": 19.1,
+    "conv": {
+      "tps": 74.0,
+      "accept": 62.2,
+      "draft_len": 2.89
+    },
+    "struct": {
+      "tps": 263.0,
+      "accept": 93.7,
+      "draft_len": 6.85
+    },
+    "prose": {
+      "tps": 57.0,
+      "accept": 50.8,
+      "draft_len": 2.2
+    },
+    "ready_s": 11.0,
+    "desc": "内存加码 RAM预算11G / ram-reserve256",
+    "rc": 0,
+    "sec": 82.0
+  },
+  "C3_nostream16k": {
+    "ssd_experts": 499,
+    "ssd_gib": 0.8,
+    "loaded_gib": 18.8,
+    "conv": {
+      "tps": 139.0,
+      "accept": 57.4,
+      "draft_len": 2.52
+    },
+    "struct": {
+      "tps": 349.0,
+      "accept": 92.6,
+      "draft_len": 6.89
+    },
+    "prose": {
+      "tps": 130.0,
+      "accept": 49.6,
+      "draft_len": 2.11
+    },
+    "ready_s": 17.0,
+    "desc": "关 KV streaming（16K 上下文）",
+    "rc": 0,
+    "sec": 64.0
+  },
+  "C4_spec0": {
+    "ssd_experts": 466,
+    "ssd_gib": 0.8,
+    "loaded_gib": 18.8,
+    "conv": {
+      "tps": 26.0,
+      "accept": null,
+      "draft_len": null
+    },
+    "struct": {
+      "tps": 28.0,
+      "accept": null,
+      "draft_len": null
+    },
+    "prose": {
+      "tps": 26.0,
+      "accept": null,
+      "draft_len": null
+    },
+    "ready_s": 11.0,
+    "desc": "关闭投机解码 --spec 0",
+    "rc": 0,
+    "sec": 373.2
+  }
+}

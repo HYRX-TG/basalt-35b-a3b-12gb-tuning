@@ -1,0 +1,18 @@
+basalt-bench  build bb70ebecd4  power limit 100 W
+
+| test      | t/s | accept % | draft len |
+| --------- | --: | -------: | --------: |
+| tg conv   |  74 |     62.2 |      2.89 |
+| tg struct | 263 |     93.7 |      6.85 |
+| tg prose  |  57 |     50.8 |      2.20 |
+
+=== STDERR ===
+basalt-bench: starting D:\basalt\basalt-v0.8.0-windows-x64\bin\basalt.exe (log: C:\Users\tang\AppData\Local\Temp/basalt-bench-52296\engine.log)
+basalt-bench: engine: warning: --resident-budget-gib 11.0 exceeds available-room estimate 10.0 (12.7 GiB available, 2.7 GiB reserve/cache/driver overhead); total-room cap 27.9
+basalt-bench: loading 19.1 GiB
+basalt-bench: engine: warning: 327 experts on SSD (0.5 GiB) · free 0.5 GiB RAM, or a smaller quant, gpu 0,1 with gpu-mode peer
+basalt-bench: loading weights 19.1 / 19.1 GiB done (8 s)
+basalt-bench: engine ready in 11 s
+  run 1 conv    73.6 tok/s, 1006 tokens
+  run 1 struct  262.7 tok/s, 7230 tokens
+  run 1 prose   56.6 tok/s, 1200 tokens

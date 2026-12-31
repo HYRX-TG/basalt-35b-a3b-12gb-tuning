@@ -1,0 +1,10 @@
+
+=== STDERR ===
+basalt-bench: starting D:\basalt\basalt-v0.8.0-windows-x64\bin\basalt.exe (log: C:\Users\tang\AppData\Local\Temp/basalt-bench-28048\engine.log)
+basalt-bench: engine: warning: model 19.8 GiB, free VRAM + RAM 19.0 GiB: the rest is read from the SSD while generating (slow)
+basalt-bench: loading 18.8 GiB
+basalt-bench: engine: warning: 500 experts on SSD (0.8 GiB) · free 0.8 GiB RAM, or a smaller quant, gpu 0,1 with gpu-mode peer
+basalt-bench: loading weights 18.8 / 18.8 GiB done (8 s)
+basalt-bench: engine ready in 16 s
+  run 1 conv    153.2 tok/s, 1200 tokens
+basalt-bench: error: struct (run 1): ERR context_overflow prompt=98 max_new=8192 context=8192 slot=0: prompt (98 tokens) + max_new (8192) exceeds slot 0's context (8192)

@@ -1,0 +1,130 @@
+[
+  {
+    "ssd_experts": 2257,
+    "ssd_gib": 3.7,
+    "loaded_gib": 15.9,
+    "conv": {
+      "tps": 104.0,
+      "accept": 57.5,
+      "draft_len": 2.65
+    },
+    "struct": {
+      "tps": 309.0,
+      "accept": 93.1,
+      "draft_len": 6.85
+    },
+    "prose": {
+      "tps": 105.0,
+      "accept": 48.5,
+      "draft_len": 1.95
+    },
+    "step": 1,
+    "arm": "A_old256k",
+    "rc": 0,
+    "sec": 60.1,
+    "before": {
+      "ram_avail_gb": 18.32,
+      "gpu": "57, 36.24, 1560, 765"
+    },
+    "after": {
+      "ram_avail_gb": 18.39,
+      "gpu": "61, 37.48, 1380, 747"
+    }
+  },
+  {
+    "ssd_experts": 812,
+    "ssd_gib": 1.3,
+    "loaded_gib": 18.3,
+    "conv": {
+      "tps": 129.0,
+      "accept": 58.9,
+      "draft_len": 2.71
+    },
+    "struct": {
+      "tps": 340.0,
+      "accept": 93.7,
+      "draft_len": 6.89
+    },
+    "prose": {
+      "tps": 125.0,
+      "accept": 49.8,
+      "draft_len": 2.08
+    },
+    "step": 2,
+    "arm": "B_new12gb",
+    "rc": 0,
+    "sec": 58.3,
+    "before": {
+      "ram_avail_gb": 18.39,
+      "gpu": "61, 37.48, 1380, 747"
+    },
+    "after": {
+      "ram_avail_gb": 18.37,
+      "gpu": "61, 39.29, 1410, 746"
+    }
+  },
+  {
+    "ssd_experts": 812,
+    "ssd_gib": 1.3,
+    "loaded_gib": 18.3,
+    "conv": {
+      "tps": 129.0,
+      "accept": 58.9,
+      "draft_len": 2.71
+    },
+    "struct": {
+      "tps": 339.0,
+      "accept": 93.7,
+      "draft_len": 6.89
+    },
+    "prose": {
+      "tps": 125.0,
+      "accept": 49.8,
+      "draft_len": 2.08
+    },
+    "step": 3,
+    "arm": "B_new12gb",
+    "rc": 0,
+    "sec": 58.4,
+    "before": {
+      "ram_avail_gb": 18.37,
+      "gpu": "61, 39.29, 1410, 746"
+    },
+    "after": {
+      "ram_avail_gb": 18.34,
+      "gpu": "62, 38.55, 1380, 747"
+    }
+  },
+  {
+    "ssd_experts": 2258,
+    "ssd_gib": 3.7,
+    "loaded_gib": 15.9,
+    "conv": {
+      "tps": 103.0,
+      "accept": 56.0,
+      "draft_len": 2.6
+    },
+    "struct": {
+      "tps": 309.0,
+      "accept": 93.3,
+      "draft_len": 6.87
+    },
+    "prose": {
+      "tps": 109.0,
+      "accept": 50.4,
+      "draft_len": 2.15
+    },
+    "step": 4,
+    "arm": "A_old256k",
+    "rc": 0,
+    "sec": 63.5,
+    "before": {
+      "ram_avail_gb": 18.34,
+      "gpu": "62, 38.55, 1380, 747"
+    },
+    "after": {
+      "ram_avail_gb": 18.4,
+      "gpu": "61, 35.38, 1372, 746"
+    }
+  }
+]

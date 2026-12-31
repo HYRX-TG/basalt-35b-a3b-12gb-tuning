@@ -1,0 +1,18 @@
+basalt-bench  build bb70ebecd4  power limit 100 W
+
+| test      | t/s | accept % | draft len |
+| --------- | --: | -------: | --------: |
+| tg conv   |  72 |     57.7 |      2.79 |
+| tg struct | 260 |     92.6 |      6.87 |
+| tg prose  |  56 |     50.3 |      2.01 |
+
+=== STDERR ===
+basalt-bench: starting D:\basalt\basalt-v0.8.0-windows-x64\bin\basalt.exe (log: C:\Users\tang\AppData\Local\Temp/basalt-bench-53732\engine.log)
+basalt-bench: engine: warning: model 19.8 GiB, free VRAM + RAM 18.6 GiB: the rest is read from the SSD while generating (slow)
+basalt-bench: loading 18.4 GiB
+basalt-bench: engine: warning: 767 experts on SSD (1.3 GiB) · free 1.3 GiB RAM, or a smaller quant, gpu 0,1 with gpu-mode peer
+basalt-bench: loading weights 18.4 / 18.4 GiB done (8 s)
+basalt-bench: engine ready in 11 s
+  run 1 conv    72.1 tok/s, 1187 tokens
+  run 1 struct  260.1 tok/s, 7230 tokens
+  run 1 prose   56.0 tok/s, 1179 tokens
